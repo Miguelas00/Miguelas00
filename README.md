@@ -46,6 +46,17 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>🌙 LunaWindow <sub>· NASA Space Apps Challenge 2026 · Valencia</sub></h3>
+      <p>Una Luna en 3D en el navegador para planificar un alunizaje en el polo sur: para cualquier punto y fecha calcula si el módulo tendrá <b>luz solar</b>, <b>enlace directo con la Tierra</b> y una <b>noche</b> que aguanten sus baterías, todo con datos reales de la NASA. Reto: <a href="https://www.spaceappschallenge.org/2026/challenges/lunar-landing-site-navigator/"><i>Lunar Landing Site Navigator</i></a>.</p>
+      <img src="https://img.shields.io/badge/NASA%20Space%20Apps-0B3D91?style=flat-square&logo=nasa&logoColor=white" alt="NASA Space Apps" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Repositorio-privado-555555?style=flat-square&logo=github&logoColor=white" alt="Repositorio privado" />
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🛰️ <a href="https://github.com/Miguelas00/VigilaCampus">Vigía del Campus</a></h3>
       <p>App de escritorio para Windows que revisa el Campus Virtual de la UCLM y avisa de material nuevo, notas, avisos de foros y entregas pendientes. Sin IA y en local.</p>
