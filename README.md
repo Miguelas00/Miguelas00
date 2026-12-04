@@ -89,15 +89,6 @@
   <img src="https://streak-stats.demolab.com?user=Miguelas00&theme=tokyonight&hide_border=true&locale=es" alt="Racha" />
 </p>
 
-<!-- Serpiente de contribuciones (la regenera cada día .github/workflows/snake.yml) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Miguelas00/Miguelas00/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Miguelas00/Miguelas00/output/github-snake.svg" />
-    <img alt="Serpiente comiéndose la gráfica de contribuciones" src="https://raw.githubusercontent.com/Miguelas00/Miguelas00/output/github-snake-dark.svg" />
-  </picture>
-</p>
-
 <!-- Pie animado -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D2FF,50:3A7BD5,100:7F00FF&height=120&section=footer" alt="Pie" />
