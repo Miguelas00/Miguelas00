@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="#-english">🇬🇧 English</a> · <a href="#-español">🇪🇸 Español</a>
+  <a href="#-english">🇬🇧 English</a> · <a href="#espanol">🇪🇸 Español</a>
 </p>
 
 ```console
@@ -61,7 +61,10 @@ I build the tools I wish I already had: if something is boring and repetitive, I
 
 ---
 
-## 🇪🇸 Español
+<a name="espanol"></a>
+<details>
+<summary><b>🇪🇸 Español</b> · pulsa para leerlo en español</summary>
+<br>
 
 Estudiante de **Ingeniería de Tecnologías de Telecomunicación** en la **UCLM** (Escuela Politécnica de Cuenca).
 Me gusta construir las herramientas que me gustaría tener: si algo es aburrido y repetitivo, prefiero pasar un finde automatizándolo.
@@ -71,6 +74,8 @@ Me gusta construir las herramientas que me gustaría tener: si algo es aburrido 
 - 🛰️ **[VigilaCampus](https://github.com/Miguelas00/VigilaCampus)**: app de escritorio que te avisa de material nuevo, notas, foros y entregas del Campus Virtual de la UCLM. <a href="https://github.com/Miguelas00/VigilaCampus/releases/latest"><img src="https://img.shields.io/github/v/release/Miguelas00/VigilaCampus?label=download&style=flat-square&color=3A7BD5&logo=github" alt="Download latest release"></a>
 
 📫 [LinkedIn](https://www.linkedin.com/in/miguel-%C3%A1ngel-cort%C3%A9s-verd%C3%BA/) · ¡Escríbeme en español o en inglés!
+
+</details>
 
 ---
 
