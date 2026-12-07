@@ -44,7 +44,7 @@ I build the tools I wish I already had: if something is boring and repetitive, I
 | Project | What it is | Stack |
 |---|---|---|
 | 🌕 **LunaWindow** | A 3D Moon in the browser to plan a landing at the lunar south pole: for any spot and date it works out **sunlight** for power, a **direct radio link** with Earth and how long the **lunar night** lasts, all from real NASA data. Born at NASA Space Apps 2026; the team kept building it afterwards. *(private repo)* | JavaScript · TypeScript · Python · NASA SPICE |
-| 🎼 **[Batuta](https://github.com/Miguelas00/FusionIA)** | Terminal orchestrator that hands each task to several AI CLIs (Claude Code, Antigravity…) using the subscriptions you already pay for. Rule nº 1: never pay for an API. | Go |
+| 🎼 **[Batuta](https://github.com/Miguelas00/FusionIA)** | Terminal orchestrator that hands each task to several AI CLIs (Claude Code, Antigravity…) using the subscriptions you already pay for. Rule nº 1: never pay for an API. Built together with [@PedrocheP](https://github.com/PedrocheP). | Go |
 | 🛰️ **[VigilaCampus](https://github.com/Miguelas00/VigilaCampus)** | Desktop app for Windows and Linux that watches the UCLM Virtual Campus and pings you about new material, grades, forum posts and deadlines. No AI, fully local. | JavaScript · Electron |
 
 ### 🏆 Hackathons
@@ -65,7 +65,7 @@ Estudiante de **Ingeniería de Tecnologías de Telecomunicación** en la **UCLM*
 Me gusta construir las herramientas que me gustaría tener: si algo es aburrido y repetitivo, prefiero pasar un finde automatizándolo.
 
 - 🌕 **LunaWindow**: la Luna en 3D para planificar un alunizaje en el polo sur con datos reales de la NASA. Nació en el **NASA Space Apps Challenge 2026** (Valencia).
-- 🎼 **[Batuta](https://github.com/Miguelas00/FusionIA)**: orquestador de terminal que reparte cada tarea entre varias IAs usando tus suscripciones, nunca APIs de pago.
+- 🎼 **[Batuta](https://github.com/Miguelas00/FusionIA)**: orquestador de terminal que reparte cada tarea entre varias IAs usando tus suscripciones, nunca APIs de pago. Lo hacemos junto a [@PedrocheP](https://github.com/PedrocheP).
 - 🛰️ **[VigilaCampus](https://github.com/Miguelas00/VigilaCampus)**: app de escritorio que te avisa de material nuevo, notas, foros y entregas del Campus Virtual de la UCLM.
 
 📫 [LinkedIn](https://www.linkedin.com/in/miguel-%C3%A1ngel-cort%C3%A9s-verd%C3%BA/) · ¡Escríbeme en español o en inglés!
