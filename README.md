@@ -93,15 +93,24 @@ Me gusta construir las herramientas que me gustaría tener: si algo es aburrido 
 </details>
 
 <details>
-<summary>📶 <code>iwconfig</code> · check my signal · <i>mira mi cobertura</i></summary>
+<summary>🛰️ <code>traceroute moon</code> · how I got here · <i>cómo he llegado hasta aquí</i></summary>
 
 ```console
-$ iwconfig miguel0
-miguel0   IEEE 802.11  ESSID:"UCLM-Cuenca"
-          Mode:Student  Frequency:2.4 GHz  Access Point: Coffee-Machine
-          Link Quality=70/70  Signal level=-30 dBm
-          Motivation:high  Sleep:low  Deadlines:managed by VigilaCampus 🛰️
+$ traceroute moon.south-pole
+traceroute to moon.south-pole (384,400 km), 30 hops max
+ 1  home.cuenca             0.1 ms   curiosity: up
+ 2  eps-cuenca.uclm.es      2 y      Telecommunications Engineering
+ 3  labs.uclm.es            *        MATLAB, VHDL, Quartus/Questa, Wireshark
+ 4  vigilacampus.local      *        first app: watches the campus for me
+ 5  batuta.go               *        several AIs, zero paid APIs
+ 6  valencia.spaceapps.org  48 h     NASA Space Apps Challenge 2026
+ 7  moon.south-pole         1.28 s   LunaWindow: landing site planner
+ 8  * * *                            next hop: your team?
 ```
+
+The Moon is ~1.28 light-seconds away, so hop 7 is the real radio delay. Hop 8 is still unassigned: [let's talk](https://www.linkedin.com/in/miguel-%C3%A1ngel-cort%C3%A9s-verd%C3%BA/). 📡
+
+*La Luna está a ~1,28 segundos luz: el salto 7 es el retardo real de la señal. El salto 8 sigue libre: [hablamos](https://www.linkedin.com/in/miguel-%C3%A1ngel-cort%C3%A9s-verd%C3%BA/).*
 </details>
 
 <p align="center"><sub>📡 There are 3 hidden signals on this page. The tower up there never stops transmitting. Found them all? · 73!</sub></p>
