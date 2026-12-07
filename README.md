@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="#-english">🇬🇧 English</a> · <a href="#espanol">🇪🇸 Español</a>
+  <a href="#english"><img src="https://flagcdn.com/24x18/gb.png" width="20" height="15" alt="UK"> English</a> · <a href="#espanol"><img src="https://flagcdn.com/24x18/es.png" width="20" height="15" alt="España"> Español</a>
 </p>
 
 ```console
@@ -34,7 +34,9 @@ PING miguel (Cuenca, Spain) 56(84) bytes of data.
 
 ---
 
-## 🇬🇧 English
+<a name="english"></a>
+
+## <img src="https://flagcdn.com/24x18/gb.png" width="20" height="15" alt="UK"> English
 
 Telecommunications Engineering student at **UCLM** (Polytechnic School of Cuenca, Spain).
 I build the tools I wish I already had: if something is boring and repetitive, I'd rather spend a weekend automating it.
@@ -63,7 +65,7 @@ I build the tools I wish I already had: if something is boring and repetitive, I
 
 <a name="espanol"></a>
 <details>
-<summary><b>🇪🇸 Español</b> · pulsa para leerlo en español</summary>
+<summary><b><img src="https://flagcdn.com/24x18/es.png" width="20" height="15" alt="España"> Español</b> · pulsa para leerlo en español</summary>
 <br>
 
 Estudiante de **Ingeniería de Tecnologías de Telecomunicación** en la **UCLM** (Escuela Politécnica de Cuenca).
