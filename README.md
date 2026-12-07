@@ -26,7 +26,7 @@ PING miguel (Cuenca, Spain) 56(84) bytes of data.
 64 bytes from stack:    Go · JavaScript · TypeScript · Python · Java      ttl=64
 64 bytes from setup:    Arch Linux + Hyprland (Omarchy), custom theme     ttl=64
 64 bytes from likes:    electronics, signals, networks, automating stuff  ttl=64
-64 bytes from now:      LunaWindow 🌕 · Batuta 🎼 · VigilaCampus 🛰️        ttl=64
+64 bytes from now:      LunaWindow · Batuta · VigilaCampus                ttl=64
 
 --- miguel ping statistics ---
 3 projects transmitted, 1 hackathon received, 0% packet loss
@@ -56,13 +56,6 @@ I build the tools I wish I already had: if something is boring and repetitive, I
 <p>
   <img src="https://skillicons.dev/icons?i=go,js,ts,python,java,nodejs,electron,linux,arch,git,vscode&theme=dark" alt="Go, JavaScript, TypeScript, Python, Java, Node.js, Electron, Linux, Arch, Git, VS Code">
 </p>
-
-### 🎲 Fun facts
-
-- 🧠 I run a **35-billion-parameter AI model locally** on my laptop's 8 GB GPU, at ~43 tokens per second. No cloud, no limits.
-- 🌍 In LunaWindow I added **earthshine**: the faint light the Earth reflects onto the Moon's night side.
-- 🐧 My daily driver is Arch + Hyprland with a theme I tuned myself, down to the panel opacity.
-- 📶 I'd rather spend 5 hours automating a task than 5 minutes doing it by hand. (VigilaCampus is proof.)
 
 ---
 
