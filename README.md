@@ -47,7 +47,7 @@ I build the tools I wish I already had: if something is boring and repetitive, I
 |---|---|---|
 | 🌕 **LunaWindow** | A 3D Moon in the browser to plan a landing at the lunar south pole: for any spot and date it works out **sunlight** for power, a **direct radio link** with Earth and how long the **lunar night** lasts, all from real NASA data. Born at NASA Space Apps 2026; the team kept building it afterwards. *(private repo)* | JavaScript · TypeScript · Python · NASA SPICE |
 | 🎼 **[Batuta](https://github.com/Miguelas00/FusionIA)** | Terminal orchestrator that hands each task to several AI CLIs (Claude Code, Antigravity…) using the subscriptions you already pay for. Rule nº 1: never pay for an API. Created by [@PedrocheP](https://github.com/PedrocheP), co-authored by me. | Go |
-| 🛰️ **[VigilaCampus](https://github.com/Miguelas00/VigilaCampus)**<br><a href="https://github.com/Miguelas00/VigilaCampus/releases/latest"><img src="https://img.shields.io/github/v/release/Miguelas00/VigilaCampus?label=download&style=flat-square&color=3A7BD5&logo=github" alt="Download latest release"></a> | Desktop app for Windows and Linux that watches the UCLM Virtual Campus and pings you about new material, grades, forum posts and deadlines. No AI, fully local. | JavaScript · Electron |
+| 🛰️ **[VigilaCampus](https://github.com/Miguelas00/VigilaCampus)**<br><a href="https://github.com/Miguelas00/VigilaCampus/releases/latest"><img src="https://img.shields.io/github/v/release/Miguelas00/VigilaCampus?label=download&style=flat-square&color=3A7BD5&logo=github" alt="Download latest release"></a> | App for Windows, Linux, or 24/7 in the cloud that watches the UCLM Virtual Campus and notifies you about new material, grades, forum posts, and deadlines — with full remote control via Telegram bot. No AI, your own session. | JavaScript · Electron |
 | 🧩 **[dotai](https://github.com/Miguelas00/dotai)**<br><a href="https://www.npmjs.com/package/@miguelass/dotai"><img src="https://img.shields.io/npm/v/@miguelass/dotai?label=npm&style=flat-square&color=CB3837&logo=npm" alt="npm version"></a> | CLI that syncs AI coding rules, skills, and MCP server configs across 9 tools (Cursor, Claude Code, Gemini CLI, Copilot, Codex, Antigravity, Windsurf, Cline, Zed) from one `.dotai/` folder, with interactive conflict resolution and a deterministic context-budget `audit` command. | TypeScript · Node.js · Zod |
 
 ### 🏆 Hackathons
@@ -57,7 +57,7 @@ I build the tools I wish I already had: if something is boring and repetitive, I
 ### 🛠️ Tools I use
 
 <p>
-  <img src="https://skillicons.dev/icons?i=go,js,ts,python,java,nodejs,electron,linux,arch,git,vscode&theme=dark" alt="Go, JavaScript, TypeScript, Python, Java, Node.js, Electron, Linux, Arch, Git, VS Code">
+  <img src="https://skillicons.dev/icons?i=go,js,ts,python,java,nodejs,electron,linux,arch,azure,git,vscode&theme=dark" alt="Go, JavaScript, TypeScript, Python, Java, Node.js, Electron, Linux, Arch, Azure, Git, VS Code">
 </p>
 
 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/miguel-%C3%A1ngel-cort%C3%A9s-verd%C3%BA/) · Happy to chat in English or Spanish.
@@ -74,7 +74,7 @@ Me gusta construir las herramientas que me gustaría tener: si algo es aburrido 
 
 - 🌕 **LunaWindow**: la Luna en 3D para planificar un alunizaje en el polo sur con datos reales de la NASA. Nació en el **NASA Space Apps Challenge 2026** (Valencia).
 - 🎼 **[Batuta](https://github.com/Miguelas00/FusionIA)**: orquestador de terminal que reparte cada tarea entre varias IAs usando tus suscripciones, nunca APIs de pago. Su autor es [@PedrocheP](https://github.com/PedrocheP) y yo soy coautor.
-- 🛰️ **[VigilaCampus](https://github.com/Miguelas00/VigilaCampus)**: app de escritorio que te avisa de material nuevo, notas, foros y entregas del Campus Virtual de la UCLM. <a href="https://github.com/Miguelas00/VigilaCampus/releases/latest"><img src="https://img.shields.io/github/v/release/Miguelas00/VigilaCampus?label=download&style=flat-square&color=3A7BD5&logo=github" alt="Download latest release"></a>
+- 🛰️ **[VigilaCampus](https://github.com/Miguelas00/VigilaCampus)**: app para Windows, Linux o 24/7 en la nube que te avisa de material nuevo, notas, foros y entregas del Campus Virtual de la UCLM, con control remoto completo por bot de Telegram. <a href="https://github.com/Miguelas00/VigilaCampus/releases/latest"><img src="https://img.shields.io/github/v/release/Miguelas00/VigilaCampus?label=download&style=flat-square&color=3A7BD5&logo=github" alt="Download latest release"></a>
 - 🧩 **[dotai](https://github.com/Miguelas00/dotai)**: CLI en TypeScript que sincroniza reglas, skills y servidores MCP entre 9 herramientas de IA (Cursor, Claude Code, Gemini CLI, Copilot, Codex, Antigravity, Windsurf, Cline y Zed) desde una única carpeta `.dotai/`, con resolución interactiva de conflictos y auditoría de contexto (`dotai audit`). <a href="https://www.npmjs.com/package/@miguelass/dotai"><img src="https://img.shields.io/npm/v/@miguelass/dotai?label=npm&style=flat-square&color=CB3837&logo=npm" alt="npm version"></a>
 
 📫 [LinkedIn](https://www.linkedin.com/in/miguel-%C3%A1ngel-cort%C3%A9s-verd%C3%BA/) · ¡Escríbeme en español o en inglés!
