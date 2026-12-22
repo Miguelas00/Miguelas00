@@ -10,7 +10,7 @@
 <h1 align="center">Hi, I'm Miguel Ángel 📡</h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/miguel-%C3%A1ngel-cort%C3%A9s-verd%C3%BA/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjEzIDEuNDUtMi4xMyAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMiAyLjA2IDIuMDYgMCAwIDEgMCA0LjEyek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjcydjIwLjU2QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzJWMS43MkMyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8+PC9zdmc+&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/miguel-angel-cortes-verdu/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjEzIDEuNDUtMi4xMyAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMiAyLjA2IDIuMDYgMCAwIDEgMCA0LjEyek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjcydjIwLjU2QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzJWMS43MkMyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8+PC9zdmc+&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/📍-Cuenca,_Spain-555?style=for-the-badge" alt="Cuenca, Spain">
   <img src="https://img.shields.io/badge/NASA_Space_Apps-2026-0B3D91?style=for-the-badge&logo=nasa&logoColor=white" alt="NASA Space Apps 2026">
 </p>
@@ -60,7 +60,7 @@ I build the tools I wish I already had: if something is boring and repetitive, I
   <img src="https://skillicons.dev/icons?i=go,js,ts,python,java,nodejs,electron,linux,arch,azure,git,vscode&theme=dark" alt="Go, JavaScript, TypeScript, Python, Java, Node.js, Electron, Linux, Arch, Azure, Git, VS Code">
 </p>
 
-📫 Reach me on [LinkedIn](https://www.linkedin.com/in/miguel-%C3%A1ngel-cort%C3%A9s-verd%C3%BA/) · Happy to chat in English or Spanish.
+📫 Reach me on [LinkedIn](https://www.linkedin.com/in/miguel-angel-cortes-verdu/) · Happy to chat in English or Spanish.
 
 ---
 
@@ -77,7 +77,7 @@ Me gusta construir las herramientas que me gustaría tener: si algo es aburrido 
 - 🛰️ **[VigilaCampus](https://github.com/Miguelas00/VigilaCampus)**: app para Windows, Linux o 24/7 en la nube que te avisa de material nuevo, notas, foros y entregas del Campus Virtual de la UCLM, con control remoto completo por bot de Telegram. <a href="https://github.com/Miguelas00/VigilaCampus/releases/latest"><img src="https://img.shields.io/github/v/release/Miguelas00/VigilaCampus?label=download&style=flat-square&color=3A7BD5&logo=github" alt="Download latest release"></a>
 - 🧩 **[dotai](https://github.com/Miguelas00/dotai)**: CLI + panel web local (`dotai ui`) en TypeScript que sincroniza reglas, skills, archivos `ignore` y servidores MCP entre 9 herramientas de IA, con Safe Sync (secretos MCP, Unicode oculto y lockfile anti-*MCPoison*), medidor real de tokens MCP (`tools/list`), y migración en 1 clic. <a href="https://www.npmjs.com/package/@miguelass/dotai"><img src="https://img.shields.io/npm/v/@miguelass/dotai?label=npm&style=flat-square&color=CB3837&logo=npm" alt="npm version"></a>
 
-📫 [LinkedIn](https://www.linkedin.com/in/miguel-%C3%A1ngel-cort%C3%A9s-verd%C3%BA/) · ¡Escríbeme en español o en inglés!
+📫 [LinkedIn](https://www.linkedin.com/in/miguel-angel-cortes-verdu/) · ¡Escríbeme en español o en inglés!
 
 </details>
 
@@ -119,9 +119,9 @@ traceroute to moon.south-pole (384,400 km), 30 hops max
  8  * * *                            next hop: your team?
 ```
 
-The Moon is ~1.28 light-seconds away, so hop 7 is the real radio delay. Hop 8 is still unassigned: [let's talk](https://www.linkedin.com/in/miguel-%C3%A1ngel-cort%C3%A9s-verd%C3%BA/). 📡
+The Moon is ~1.28 light-seconds away, so hop 7 is the real radio delay. Hop 8 is still unassigned: [let's talk](https://www.linkedin.com/in/miguel-angel-cortes-verdu/). 📡
 
-*La Luna está a ~1,28 segundos luz: el salto 7 es el retardo real de la señal. El salto 8 sigue libre: [hablamos](https://www.linkedin.com/in/miguel-%C3%A1ngel-cort%C3%A9s-verd%C3%BA/).*
+*La Luna está a ~1,28 segundos luz: el salto 7 es el retardo real de la señal. El salto 8 sigue libre: [hablamos](https://www.linkedin.com/in/miguel-angel-cortes-verdu/).*
 </details>
 
 <p align="center"><sub>📡 There are 3 hidden signals on this page. The tower up there never stops transmitting. Found them all? · 73!</sub></p>
